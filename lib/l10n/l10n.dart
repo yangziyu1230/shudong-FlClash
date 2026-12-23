@@ -9500,6 +9500,78 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Not generated'**
   String get mitmTrustNotGenerated;
+
+  /// No description provided for @gwAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'GW Account'**
+  String get gwAccount;
+
+  /// No description provided for @gwEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get gwEmail;
+
+  /// No description provided for @gwLoginFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'GW sign-in failed'**
+  String get gwLoginFailed;
+
+  /// No description provided for @gwNotLoggedIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to GW first'**
+  String get gwNotLoggedIn;
+
+  /// No description provided for @gwHelperMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'GW helper not found. Install GW or set GW_HELPER_BIN / GW_HELPER_DIR.'**
+  String get gwHelperMissing;
+
+  /// No description provided for @gwHelperStartFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Failed to start GW helper'**
+  String get gwHelperStartFailed;
+
+  /// No description provided for @gwServerUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'GW server is unreachable'**
+  String get gwServerUnavailable;
+
+  /// No description provided for @gwPullSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Pull subscription'**
+  String get gwPullSubscription;
+
+  /// No description provided for @gwUpdateSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Update subscription'**
+  String get gwUpdateSubscription;
+
+  /// No description provided for @gwSubscriptionUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription saved'**
+  String get gwSubscriptionUpdated;
+
+  /// No description provided for @gwSubscriptionFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Failed to get subscription'**
+  String get gwSubscriptionFailed;
+
+  /// No description provided for @gwNoSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'No subscription pulled yet'**
+  String get gwNoSubscription;
 }
 
 class _AppLocalizationsDelegate

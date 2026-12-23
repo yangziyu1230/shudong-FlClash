@@ -1769,5 +1769,17 @@
   "certificate": "Certificate",
   "mitmNoCertificateTip": "Decrypting HTTPS needs a root certificate that FlClash generates on this device.",
   "generate": "Generate",
-  "mitmTrustNotGenerated": "Not generated"
+  "mitmTrustNotGenerated": "Not generated",
+  "gwAccount": "GW Account",
+  "gwEmail": "Email",
+  "gwLoginFailed": "GW sign-in failed",
+  "gwNotLoggedIn": "Sign in to GW first",
+  "gwHelperMissing": "GW helper not found. Install GW or set GW_HELPER_BIN / GW_HELPER_DIR.",
+  "gwHelperStartFailed": "Failed to start GW helper",
+  "gwServerUnavailable": "GW server is unreachable",
+  "gwPullSubscription": "Pull subscription",
+  "gwUpdateSubscription": "Update subscription",
+  "gwSubscriptionUpdated": "Subscription saved",
+  "gwSubscriptionFailed": "Failed to get subscription",
+  "gwNoSubscription": "No subscription pulled yet"
 }

@@ -5422,4 +5422,41 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get mitmTrustNotGenerated => 'Не создан';
+
+  @override
+  String get gwAccount => 'Аккаунт GW';
+
+  @override
+  String get gwEmail => 'Эл. почта';
+
+  @override
+  String get gwLoginFailed => 'Не удалось войти в GW';
+
+  @override
+  String get gwNotLoggedIn => 'Сначала войдите в GW';
+
+  @override
+  String get gwHelperMissing =>
+      'GW helper не найден. Установите GW или задайте GW_HELPER_BIN / GW_HELPER_DIR.';
+
+  @override
+  String get gwHelperStartFailed => 'Не удалось запустить GW helper';
+
+  @override
+  String get gwServerUnavailable => 'Сервер GW недоступен';
+
+  @override
+  String get gwPullSubscription => 'Получить подписку';
+
+  @override
+  String get gwUpdateSubscription => 'Обновить подписку';
+
+  @override
+  String get gwSubscriptionUpdated => 'Подписка сохранена';
+
+  @override
+  String get gwSubscriptionFailed => 'Не удалось получить подписку';
+
+  @override
+  String get gwNoSubscription => 'Подписка ещё не получена';
 }

@@ -5173,4 +5173,41 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get mitmTrustNotGenerated => '未生成';
+
+  @override
+  String get gwAccount => 'GW アカウント';
+
+  @override
+  String get gwEmail => 'メールアドレス';
+
+  @override
+  String get gwLoginFailed => 'GW ログインに失敗しました';
+
+  @override
+  String get gwNotLoggedIn => '先に GW にログインしてください';
+
+  @override
+  String get gwHelperMissing =>
+      'GW helper が見つかりません。GW をインストールするか GW_HELPER_BIN / GW_HELPER_DIR を設定してください。';
+
+  @override
+  String get gwHelperStartFailed => 'GW helper の起動に失敗しました';
+
+  @override
+  String get gwServerUnavailable => 'GW サーバーに接続できません';
+
+  @override
+  String get gwPullSubscription => 'サブスクリプションを取得';
+
+  @override
+  String get gwUpdateSubscription => 'サブスクリプションを更新';
+
+  @override
+  String get gwSubscriptionUpdated => 'サブスクリプションを保存しました';
+
+  @override
+  String get gwSubscriptionFailed => 'サブスクリプションの取得に失敗しました';
+
+  @override
+  String get gwNoSubscription => 'サブスクリプション未取得';
 }

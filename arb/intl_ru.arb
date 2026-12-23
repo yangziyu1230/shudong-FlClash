@@ -1564,5 +1564,17 @@
   "certificate": "Сертификат",
   "mitmNoCertificateTip": "Для расшифровки HTTPS нужен корневой сертификат, который FlClash создаёт на этом устройстве.",
   "generate": "Создать",
-  "mitmTrustNotGenerated": "Не создан"
+  "mitmTrustNotGenerated": "Не создан",
+  "gwAccount": "Аккаунт GW",
+  "gwEmail": "Эл. почта",
+  "gwLoginFailed": "Не удалось войти в GW",
+  "gwNotLoggedIn": "Сначала войдите в GW",
+  "gwHelperMissing": "GW helper не найден. Установите GW или задайте GW_HELPER_BIN / GW_HELPER_DIR.",
+  "gwHelperStartFailed": "Не удалось запустить GW helper",
+  "gwServerUnavailable": "Сервер GW недоступен",
+  "gwPullSubscription": "Получить подписку",
+  "gwUpdateSubscription": "Обновить подписку",
+  "gwSubscriptionUpdated": "Подписка сохранена",
+  "gwSubscriptionFailed": "Не удалось получить подписку",
+  "gwNoSubscription": "Подписка ещё не получена"
 }

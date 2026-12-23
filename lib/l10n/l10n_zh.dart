@@ -5125,4 +5125,41 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get mitmTrustNotGenerated => '未生成';
+
+  @override
+  String get gwAccount => 'GW 账号';
+
+  @override
+  String get gwEmail => '邮箱';
+
+  @override
+  String get gwLoginFailed => 'GW 登录失败';
+
+  @override
+  String get gwNotLoggedIn => '请先登录 GW 账号';
+
+  @override
+  String get gwHelperMissing =>
+      '未找到 GW helper，请安装 GW 或设置 GW_HELPER_BIN / GW_HELPER_DIR';
+
+  @override
+  String get gwHelperStartFailed => '启动 GW helper 失败';
+
+  @override
+  String get gwServerUnavailable => 'GW 服务端不可用';
+
+  @override
+  String get gwPullSubscription => '拉取订阅';
+
+  @override
+  String get gwUpdateSubscription => '更新订阅';
+
+  @override
+  String get gwSubscriptionUpdated => '订阅已保存';
+
+  @override
+  String get gwSubscriptionFailed => '获取订阅失败';
+
+  @override
+  String get gwNoSubscription => '尚未拉取订阅';
 }

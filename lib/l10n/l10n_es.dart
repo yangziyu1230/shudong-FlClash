@@ -5473,4 +5473,41 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get mitmTrustNotGenerated => 'No generado';
+
+  @override
+  String get gwAccount => 'Cuenta GW';
+
+  @override
+  String get gwEmail => 'Correo electrónico';
+
+  @override
+  String get gwLoginFailed => 'Error al iniciar sesión en GW';
+
+  @override
+  String get gwNotLoggedIn => 'Inicia sesión en GW primero';
+
+  @override
+  String get gwHelperMissing =>
+      'No se encontró GW helper. Instala GW o define GW_HELPER_BIN / GW_HELPER_DIR.';
+
+  @override
+  String get gwHelperStartFailed => 'No se pudo iniciar GW helper';
+
+  @override
+  String get gwServerUnavailable => 'Servidor GW no disponible';
+
+  @override
+  String get gwPullSubscription => 'Obtener suscripción';
+
+  @override
+  String get gwUpdateSubscription => 'Actualizar suscripción';
+
+  @override
+  String get gwSubscriptionUpdated => 'Suscripción guardada';
+
+  @override
+  String get gwSubscriptionFailed => 'Error al obtener la suscripción';
+
+  @override
+  String get gwNoSubscription => 'Aún no se ha obtenido ninguna suscripción';
 }

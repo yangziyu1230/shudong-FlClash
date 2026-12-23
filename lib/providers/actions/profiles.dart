@@ -183,10 +183,13 @@ class ProfilesAction extends _$ProfilesAction {
     try {
       if (ifMissing && await (await profile.file).exists()) return null;
       if (!isCurrent()) return null;
-      final updated = await profile.refresh(
-        validate: _validateProfile,
-        accept: isCurrent,
-      );
+      final gwProfileId = await GwService.instance.profileId();
+      final updated = gwProfileId == profile.id
+          ? await _refreshGw(profile, isCurrent)
+          : await profile.refresh(
+              validate: _validateProfile,
+              accept: isCurrent,
+            );
       final latest = ref.read(profilesProvider).getProfile(profile.id);
       if (latest == null) {
         await clearEffect(profile.id);
@@ -203,6 +206,50 @@ class ProfilesAction extends _$ProfilesAction {
     } finally {
       keys.stop(profile.updatingKey, operation);
     }
+  }
+
+  Future<Profile?> _refreshGw(
+    Profile profile,
+    bool Function() isCurrent,
+  ) async {
+    final subscription = await GwService.instance.fetchSubscription();
+    if (!isCurrent()) return null;
+    return profile
+        .copyWith(subscriptionInfo: subscription.account.info)
+        .saveFile(utf8.encode(subscription.yaml), validate: _validateProfile);
+  }
+
+  Future<Profile> saveGwSubscription(GwSubscription subscription) async {
+    final existingId = await GwService.instance.profileId();
+    final existing = existingId == null
+        ? null
+        : ref.read(profilesProvider).getProfile(existingId);
+    final url = subscription.account.subscriptionUrl;
+    final base =
+        existing ??
+        Profile.normal(label: 'GW', url: url).copyWith(autoUpdate: false);
+    final prepared = base.copyWith(
+      type: ProfileType.url,
+      url: url.isNotEmpty ? url : base.url,
+      subscriptionInfo: subscription.account.info,
+      autoUpdate: false,
+    );
+    final saved = await prepared.saveFile(
+      utf8.encode(subscription.yaml),
+      validate: _validateProfile,
+    );
+    if (existing == null) {
+      putProfile(saved);
+    } else {
+      ref.read(profilesProvider.notifier).put(saved);
+    }
+    await GwService.instance.setProfileId(saved.id);
+    if (saved.id == ref.read(currentProfileIdProvider)) {
+      ref
+          .read(setupActionProvider.notifier)
+          .applyProfileDebounce(silence: true);
+    }
+    return saved;
   }
 
   /// [ifMissing] leaves a profile alone that has its config by now.

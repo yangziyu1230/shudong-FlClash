@@ -18,6 +18,7 @@ import 'add.dart';
 import 'edit.dart';
 import 'preview.dart';
 import 'resources.dart';
+import '../gw_account.dart';
 
 Future<void> syncProfile(WidgetRef ref, Profile profile) async {
   await globalState.safeRun(
@@ -49,6 +50,11 @@ class _ProfilesViewState extends ConsumerState<ProfilesView> {
       ref.read(profilesActionProvider.notifier).updateProfiles();
 
   List<IconButtonData> _buildActions(List<Profile> profiles, bool mobile) {
+    final account = IconButtonData(
+      glyph: AppGlyphs.account,
+      onPressed: () => BaseNavigator.push(context, const GwAccountView()),
+      tooltip: context.appLocalizations.gwAccount,
+    );
     final resources = IconButtonData(
       glyph: AppGlyphs.resourceBox,
       onPressed: () =>
@@ -56,7 +62,7 @@ class _ProfilesViewState extends ConsumerState<ProfilesView> {
       tooltip: context.appLocalizations.profileResources,
     );
     if (profiles.isEmpty) {
-      return [resources];
+      return [account, resources];
     }
     return [
       if (!mobile)
@@ -77,6 +83,7 @@ class _ProfilesViewState extends ConsumerState<ProfilesView> {
         },
         tooltip: context.appLocalizations.profilesSort,
       ),
+      account,
       resources,
     ];
   }

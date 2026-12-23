@@ -1564,5 +1564,17 @@
   "certificate": "证书",
   "mitmNoCertificateTip": "解密 HTTPS 需要 FlClash 在本机生成的根证书。",
   "generate": "生成",
-  "mitmTrustNotGenerated": "未生成"
+  "mitmTrustNotGenerated": "未生成",
+  "gwAccount": "GW 账号",
+  "gwEmail": "邮箱",
+  "gwLoginFailed": "GW 登录失败",
+  "gwNotLoggedIn": "请先登录 GW 账号",
+  "gwHelperMissing": "未找到 GW helper，请安装 GW 或设置 GW_HELPER_BIN / GW_HELPER_DIR",
+  "gwHelperStartFailed": "启动 GW helper 失败",
+  "gwServerUnavailable": "GW 服务端不可用",
+  "gwPullSubscription": "拉取订阅",
+  "gwUpdateSubscription": "更新订阅",
+  "gwSubscriptionUpdated": "订阅已保存",
+  "gwSubscriptionFailed": "获取订阅失败",
+  "gwNoSubscription": "尚未拉取订阅"
 }

@@ -1564,5 +1564,17 @@
   "certificate": "인증서",
   "mitmNoCertificateTip": "HTTPS를 복호화하려면 FlClash가 이 기기에서 생성하는 루트 인증서가 필요합니다.",
   "generate": "생성",
-  "mitmTrustNotGenerated": "생성되지 않음"
+  "mitmTrustNotGenerated": "생성되지 않음",
+  "gwAccount": "GW 계정",
+  "gwEmail": "이메일",
+  "gwLoginFailed": "GW 로그인 실패",
+  "gwNotLoggedIn": "먼저 GW에 로그인하세요",
+  "gwHelperMissing": "GW helper를 찾을 수 없습니다. GW를 설치하거나 GW_HELPER_BIN / GW_HELPER_DIR를 설정하세요.",
+  "gwHelperStartFailed": "GW helper 시작 실패",
+  "gwServerUnavailable": "GW 서버에 연결할 수 없습니다",
+  "gwPullSubscription": "구독 가져오기",
+  "gwUpdateSubscription": "구독 업데이트",
+  "gwSubscriptionUpdated": "구독이 저장되었습니다",
+  "gwSubscriptionFailed": "구독을 가져오지 못했습니다",
+  "gwNoSubscription": "아직 가져온 구독이 없습니다"
 }

@@ -19,6 +19,7 @@ import 'config/network.dart';
 import 'config/tailscale.dart';
 import 'developer.dart';
 import 'disclaimer.dart';
+import 'gw_account.dart';
 import 'theme.dart';
 
 class ToolsView extends ConsumerStatefulWidget {
@@ -84,6 +85,7 @@ class _ToolViewState extends ConsumerState<ToolsView> {
         if (system.isDesktop) const _HotkeyItem(),
         const _BackupItem(),
         const _GeneralItem(),
+        const _GwAccountItem(),
       ],
     );
   }
@@ -267,6 +269,19 @@ class _InfoItem extends StatelessWidget {
       leading: const GlyphIcon(AppGlyphs.info),
       title: Text(context.appLocalizations.about),
       widget: const AboutView(),
+    );
+  }
+}
+
+class _GwAccountItem extends StatelessWidget {
+  const _GwAccountItem();
+
+  @override
+  Widget build(BuildContext context) {
+    return ListItem.open(
+      leading: const GlyphIcon(AppGlyphs.account),
+      title: Text(context.appLocalizations.gwAccount),
+      widget: const GwAccountView(),
     );
   }
 }

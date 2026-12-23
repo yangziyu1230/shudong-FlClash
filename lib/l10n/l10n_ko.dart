@@ -5260,4 +5260,41 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get mitmTrustNotGenerated => '생성되지 않음';
+
+  @override
+  String get gwAccount => 'GW 계정';
+
+  @override
+  String get gwEmail => '이메일';
+
+  @override
+  String get gwLoginFailed => 'GW 로그인 실패';
+
+  @override
+  String get gwNotLoggedIn => '먼저 GW에 로그인하세요';
+
+  @override
+  String get gwHelperMissing =>
+      'GW helper를 찾을 수 없습니다. GW를 설치하거나 GW_HELPER_BIN / GW_HELPER_DIR를 설정하세요.';
+
+  @override
+  String get gwHelperStartFailed => 'GW helper 시작 실패';
+
+  @override
+  String get gwServerUnavailable => 'GW 서버에 연결할 수 없습니다';
+
+  @override
+  String get gwPullSubscription => '구독 가져오기';
+
+  @override
+  String get gwUpdateSubscription => '구독 업데이트';
+
+  @override
+  String get gwSubscriptionUpdated => '구독이 저장되었습니다';
+
+  @override
+  String get gwSubscriptionFailed => '구독을 가져오지 못했습니다';
+
+  @override
+  String get gwNoSubscription => '아직 가져온 구독이 없습니다';
 }
